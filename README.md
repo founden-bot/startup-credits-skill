@@ -23,9 +23,9 @@ For a project with Sentry, PostHog, Neon, OpenAI, Resend and Stripe in its `pack
 
 | Tool | What you can get | Can you have it? |
 |---|---|---|
-| Sentry | Up to $5,000 in credits plus priority support | Yes, any startup |
-| PostHog | Up to $50,000 in credits, plus partner perks | Yes, any startup |
-| Neon | Up to $1,000 for self-funded teams | Yes. The $200,000 tier needs investors or an accelerator |
+| Sentry | [Up to $5,000 in credits](https://startupperks.co/programs/sentry-for-startups) for 12 months | Yes, under 2 years old and under $5M raised |
+| PostHog | [Up to $50,000 in credits](https://startupperks.co/programs/posthog-for-startups) for 12 months, plus partner perks | Yes, under 2 years old and under $5M raised |
+| Neon | [Up to $1,000 in credits](https://startupperks.co/programs/neon-startup-program) for 12 months | Yes, on the self-funded track |
 | Stripe | Startup program with fee waivers | No, it needs investors or an accelerator |
 
 Or:
