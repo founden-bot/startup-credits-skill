@@ -64,13 +64,13 @@ Start with the tools the project already uses, since those lower a bill that exi
 
 | Tool | What you can get | Can you have it? | Next step |
 |---|---|---|---|
-| Sentry | Up to $5,000 in credits | Open to any startup | Apply on its page (link) |
+| Sentry | [Sentry for Startups](https://startupperks.co/programs/sentry-for-startups): up to $5,000 in credits | Yes, under 2 years old and new to paying for Sentry | Apply |
 
 - State the amount this company would reach, not the program's headline maximum, when the terms give several tiers.
 - Say why when it does not qualify (needs an investor, new customers only, too old, wrong country). Do not leave it out in silence.
 - Credits expire, often a year or two after they are granted. If the product has no traffic yet, say which ones to claim later.
 - Say when the free plan already covers the use, so nobody applies for credits they do not need.
-- Link each program to its page from the result. Name only programs the lookup returned.
+- Make each program's name a link to its page in the result, where the user can check the terms and the way to apply. Name only programs the lookup returned.
 - Do not suggest replacing a tool that works only because another one gives credits. Mention an alternative when the user is still choosing.
 
 Do not fill in or send an application, create an account or change a plan unless the user asks for that program by name and has seen what will be sent.
