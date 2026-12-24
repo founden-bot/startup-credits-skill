@@ -3,7 +3,7 @@ name: startup-credits
 description: "Find the credits, startup programs, discounts and free plans a company can get for the tools its project already uses or is about to buy: cloud, AI APIs, databases, hosting, email, analytics, monitoring, payments, banking, CRM. Use when someone asks about startup credits or perks (AWS Activate, Google for Startups, Microsoft for Startups and the like), wants to lower a cloud, AI or SaaS bill, or is choosing a paid tool or plan for a new product. For the cost of AI API usage alone, see ai-api-costs."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Startup credits for the tools a project uses
@@ -29,10 +29,10 @@ curl -s https://startupperks.co/mcp \
   -H "Content-Type: application/json" \
   -H "Accept: application/json, text/event-stream" \
   -A "startup-credits-skill/1.0" \
-  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_startup_perks","arguments":{"query":"Sentry","limit":3}}}'
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"search_startup_perks","arguments":{"query":"Sentry","limit":5}}}'
 ```
 
-The answer is in `result.content[0].text`: each program with its value, who can have it and a link to its page. If the StartupPerks connector or plugin is installed, call its tools instead of `curl`.
+The answer is in `result.content[0].text`: each program with its value, who can have it and a link to its page. Read all the results, not only the first: a provider can have several programs, and its startup program is not always on top. Say the catalog has nothing for a provider only when no result is from that provider. If the StartupPerks connector or plugin is installed, call its tools instead of `curl`.
 
 The search shows headlines. Before you tell anyone they can have credits or a discount, read that program's terms, by the last part of its address:
 
@@ -42,7 +42,7 @@ The search shows headlines. Before you tell anyone they can have credits or a di
 
 ## 3. Look for what is missing
 
-When the user wants everything they can get, or is choosing a tool, describe the company once. Ask for the stage, the funding and the country if you do not know them, in one question.
+When the user wants everything they can get, is choosing a tool, or a tool's own program is closed to them, describe the company once. Ask for the stage, the funding and the country if you do not know them, in one question.
 
 ```json
 {"name":"find_startup_perks","arguments":{
@@ -71,7 +71,7 @@ Start with the tools the project already uses, since those lower a bill that exi
 - Credits expire, often a year or two after they are granted. If the product has no traffic yet, say which ones to claim later.
 - Say when the free plan already covers the use, so nobody applies for credits they do not need.
 - Make each program's name a link to its page in the result, where the user can check the terms and the way to apply. Name only programs the lookup returned.
-- Do not suggest replacing a tool that works only because another one gives credits. Mention an alternative when the user is still choosing.
+- When a tool's own program is closed to this company, do not stop there. Run the lookup in step 3 once more for that need alone (`"needs":["ai-ml"]` when OpenAI's startup program asks for an investor, with "AI model API credits" in the description) and read the terms of its best results. Under the table, headed "Open to you instead", list at most three credits or free allowances that do the same job, are open in the company's country and need nothing it lacks, each with its link, amount and condition. Leave the list out if nothing passes all three tests. It is an addition: do not suggest replacing a tool that works only because another one gives credits.
 
 Do not fill in or send an application, create an account or change a plan unless the user asks for that program by name and has seen what will be sent.
 
