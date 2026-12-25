@@ -1,11 +1,12 @@
 # Startup credits skill
 
-Four skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL.md`):
+Five skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL.md`):
 
 - **startup-credits** finds the credits, startup programs, discounts and free plans a company can get for the tools its project already uses, and says which ones it does not qualify for and why.
 - **when-credits-run-out** works out, for the credits and free plans a company already holds, the day each one ends, the bill the month after, and what to do before.
 - **ai-api-costs** works out what a project's AI API usage costs a month, whether a free tier covers it, and which limit it hits first.
 - **rd-tax-credit** estimates the US R&D tax credit a company can claim for the year, and drafts the project record its accountant asks for from the git history.
+- **client-software-audit** audits the software a startup or an accountant's client already pays for (QuickBooks, Xero, bank or card export): which startup programs still take paying customers, what yearly billing saves, and where an accounting firm gets partner pricing.
 
 ## Install
 
@@ -41,6 +42,10 @@ Or:
 Or:
 
 > We're a Delaware C-corp with three engineers in the US, $520,000 of salaries and no revenue. How much R&D credit do we get for 2026, and can you write up the project record from this repository?
+
+Or, for an accountant or fractional CFO checking a client's vendor list:
+
+> Here is a QuickBooks Expenses by Vendor Summary for a seed US SaaS client. Which startup programs can they still join, where can they save with annual billing or our firm's partner pricing, and what looks duplicated?
 
 ## Where the answers come from
 
