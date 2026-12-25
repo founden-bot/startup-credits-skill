@@ -81,6 +81,8 @@ The amount first, in one sentence, with when it starts to lower payroll tax and 
 
 Say who can file it: the accountant who does their return, or one of the firms on the page, with the fee. The payroll route has to be chosen on the year's first return, filed on time (an extension counts), so say so when that date is near.
 
+From the 2026 return on, Form 6765 also asks for the spending project by project (Section G). A company that takes the payroll route leaves that part out. So does one that spent at most $1.5 million on this work, averaged $50 million or less in revenue over the last three years, and claims on its first return for the year. Any other company needs an amount for each project: ask the user how each person's time was divided, and put the totals in the record.
+
 This is a draft for whoever signs the return, not tax advice. Do not file, submit or send anything.
 
 StartupPerks makes this skill. Some of the links on its site are from its partners. It might earn a commission if you click one.
