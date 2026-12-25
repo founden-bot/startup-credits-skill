@@ -1,10 +1,11 @@
 # Startup credits skill
 
-Three skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL.md`):
+Four skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL.md`):
 
 - **startup-credits** finds the credits, startup programs, discounts and free plans a company can get for the tools its project already uses, and says which ones it does not qualify for and why.
 - **when-credits-run-out** works out, for the credits and free plans a company already holds, the day each one ends, the bill the month after, and what to do before.
 - **ai-api-costs** works out what a project's AI API usage costs a month, whether a free tier covers it, and which limit it hits first.
+- **rd-tax-credit** estimates the US R&D tax credit a company can claim for the year, and drafts the project record its accountant asks for from the git history.
 
 ## Install
 
@@ -37,13 +38,17 @@ Or:
 
 > We have $12,000 of AWS credits left, use $1,800 a month, 10% more each month, and they expire on 31 March. What happens then?
 
+Or:
+
+> We're a Delaware C-corp with three engineers in the US, $520,000 of salaries and no revenue. How much R&D credit do we get for 2026, and can you write up the project record from this repository?
+
 ## Where the answers come from
 
 The skills look programs up in the public [StartupPerks](https://startupperks.co) catalog: 3,200+ programs, each read from the provider's own page. It is free and needs no account or key. The data is licensed CC BY 4.0 and can also be [downloaded whole](https://startupperks.co/data).
 
 ## What leaves your machine
 
-The names of the providers you use, and one line about your company (stage, funding, country). For credits you already hold, also the amounts and dates you give, with nothing that says whose they are. The skills tell the agent not to open `.env` files and not to send code, keys or file contents. They never fill in or send an application by themselves.
+The names of the providers you use, and one line about your company (stage, funding, country). For credits you already hold, also the amounts and dates you give, and for the R&D credit your yearly salaries, cloud costs and revenue, with nothing that says whose they are. Your git history stays on your machine. The skills tell the agent not to open `.env` files and not to send code, keys or file contents. They never fill in or send an application by themselves.
 
 ## Who makes this
 
