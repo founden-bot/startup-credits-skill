@@ -1,9 +1,9 @@
 ---
 name: startup-credits
-description: "Find the credits, startup programs, discounts and free plans a company can get for the tools its project already uses or is about to buy: cloud, AI APIs, databases, hosting, email, analytics, monitoring, payments, banking, CRM. Use when someone asks about startup credits or perks (AWS Activate, Google for Startups, Microsoft for Startups and the like), wants to lower a cloud, AI or SaaS bill, or is choosing a paid tool or plan for a new product. For the cost of AI API usage alone, see ai-api-costs."
+description: "Find the credits, startup programs, discounts and free plans a company can get for the tools its project already uses or is about to buy: cloud, AI APIs, databases, hosting, email, analytics, monitoring, payments, banking, CRM. Use when someone asks about startup credits or perks (AWS Activate, Google for Startups, Microsoft for Startups and the like), wants to lower a cloud, AI or SaaS bill, or is choosing a paid tool or plan for a new product. For credits the company holds already, see when-credits-run-out. For the cost of AI API usage alone, see ai-api-costs."
 license: MIT
 metadata:
-  version: 1.1.0
+  version: 1.2.0
 ---
 
 # Startup credits for the tools a project uses
