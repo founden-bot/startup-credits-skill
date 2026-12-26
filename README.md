@@ -69,3 +69,12 @@ Something wrong or missing? [Tell us](https://startupperks.co/list-your-program)
 ## License
 
 MIT for the skills.
+
+
+## Q1 2027 Verified Founder Stack, Document Renewals & Weekly Digest
+
+- **Newly Incorporated US Startups & Winter Cohorts:** [US LLC / C-Corp Stack](https://startupperks.co/collections/q1-2027-newly-incorporated-us-llc?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill) · [Winter Cohort Week-1](https://startupperks.co/collections/q1-2027-accelerator-cohort-week-1?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill) · [No-VC Bootstrapped](https://startupperks.co/collections/q1-2027-bootstrapped-founders?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill)
+- **Document, 1099-NEC ($2,000 threshold, Feb 1) & E-Sign Renewals:** [DocHub](https://startupperks.co/programs/dochub-free-plan?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill), [pdfFiller](https://startupperks.co/programs/pdffiller-free-trial?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill), [SignNow](https://startupperks.co/programs/signnow-free-trial?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill), [Papermark](https://startupperks.co/programs/papermark-data-rooms-free-trial?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill) ([Renewal Calculator](https://startupperks.co/document-renewals?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill))
+- **Spend, Newsletter & Partner Ops:** [Navan](https://startupperks.co/programs/navan-business-free?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill), [Kit](https://startupperks.co/programs/kit-free-plan?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill), [PartnerStack](https://startupperks.co/programs/partnerstack-partnerstack-for-startups?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill), [Rippling](https://startupperks.co/programs/rippling-for-startups-months-free-promo?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill)
+- **Weekly Founder Perks Email & RSS:** https://startupperks.co/newsletter (RSS: https://startupperks.co/newsletter/feed.xml)
+- **Sponsor a Q1 Placement ($250 / 30 days self-serve):** https://startupperks.co/sponsor?utm_source=github&utm_medium=referral&utm_campaign=startup-credits-skill
