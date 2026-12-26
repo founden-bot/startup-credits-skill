@@ -1,11 +1,12 @@
 # Startup credits skill
 
-Five skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL.md`):
+Skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL.md`):
 
 - **startup-credits** finds the credits, startup programs, discounts and free plans a company can get for the tools its project already uses, and says which ones it does not qualify for and why.
 - **when-credits-run-out** works out, for the credits and free plans a company already holds, the day each one ends, the bill the month after, and what to do before.
 - **ai-api-costs** works out what a project's AI API usage costs a month, whether a free tier covers it, and which limit it hits first.
 - **rd-tax-credit** estimates the US R&D tax credit a company can claim for the year, and drafts the project record its accountant asks for from the git history.
+- **us-company-setup** sets up a US company in the right order for founders in or outside the US: LLC or Delaware C corporation, state fee, EIN with or without a Social Security number, the 83(b) date, the first bank account and the yearly dates, with the current formation offers.
 - **client-software-audit** audits the software a startup or an accountant's client already pays for (QuickBooks, Xero, bank or card export): which startup programs still take paying customers, what yearly billing saves, and where an accounting firm gets partner pricing.
 
 ## Install
@@ -43,6 +44,10 @@ Or:
 
 > We're a Delaware C-corp with three engineers in the US, $520,000 of salaries and no revenue. How much R&D credit do we get for 2026, and can you write up the project record from this repository?
 
+Or:
+
+> I live in Lagos and have my first three paying customers. I want a US company and a US bank account. What do I do, in what order, and what does it cost?
+
 Or, for an accountant or fractional CFO checking a client's vendor list:
 
 > Here is a QuickBooks Expenses by Vendor Summary for a seed US SaaS client. Which startup programs can they still join, where can they save with annual billing or our firm's partner pricing, and what looks duplicated?
@@ -53,7 +58,7 @@ The skills look programs up in the public [StartupPerks](https://startupperks.co
 
 ## What leaves your machine
 
-The names of the providers you use, and one line about your company (stage, funding, country). For credits you already hold, also the amounts and dates you give, and for the R&D credit your yearly salaries, cloud costs and revenue, with nothing that says whose they are. Your git history stays on your machine. The skills tell the agent not to open `.env` files and not to send code, keys or file contents. They never fill in or send an application by themselves.
+The names of the providers you use, and one line about your company (stage, funding, country). For a new US company, only whether its owners live in the US. For credits you already hold, also the amounts and dates you give, and for the R&D credit your yearly salaries, cloud costs and revenue, with nothing that says whose they are. Your git history stays on your machine. The skills tell the agent not to open `.env` files and not to send code, keys or file contents. They never fill in or send an application by themselves.
 
 ## Who makes this
 
