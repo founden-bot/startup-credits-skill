@@ -6,6 +6,7 @@ Skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL
 - **when-credits-run-out** works out, for the credits and free plans a company already holds, the day each one ends, the bill the month after, and what to do before.
 - **ai-api-costs** works out what a project's AI API usage costs a month, whether a free tier covers it, and which limit it hits first.
 - **rd-tax-credit** estimates the US R&D tax credit a company can claim for the year, and drafts the project record its accountant asks for from the git history.
+- **founder-document-workflow** prepares an immediate startup document task (Mutual NDA, 1099/W-9 packet, 30-day IRS Section 83(b) election, investor data room with NDA gate, automated form/CRM PDFs, or month-end receipt capture) and matches it to a live-verified qualifying trial at [StartupPerks Document Workflow Kit](https://startupperks.co/tools/document-workflow?utm_source=github&utm_medium=agent-skill&utm_campaign=founder-doc-workflow).
 - **us-company-setup** sets up a US company in the right order for founders in or outside the US: LLC or Delaware C corporation, state fee, EIN with or without a Social Security number, the 83(b) date, the first bank account and the yearly dates, with the current formation offers.
 - **client-software-audit** audits the software a startup or an accountant's client already pays for (QuickBooks, Xero, bank or card export): which startup programs still take paying customers, what yearly billing saves, and where an accounting firm gets partner pricing.
 
