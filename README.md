@@ -84,3 +84,5 @@ MIT for the skills.
 
 ### Investor Data Room & Pitch Deck Sharing Skill
 - [`skills/investor-data-room/SKILL.md`](skills/investor-data-room/SKILL.md): Plan Pre-Seed, Seed, Series A, and IP/EU zero-knowledge investor data rooms via `plan_investor_data_room` on `https://startupperks.co/mcp` or [the interactive planner](https://startupperks.co/tools/investor-data-room?utm_source=github&utm_medium=skill&utm_campaign=investor-data-room) (Papermark, HelpRange `STARTUPPERKS25`, DocSend, Tresorit). Standalone kit: [`founden-bot/investor-data-room-kit`](https://github.com/founden-bot/investor-data-room-kit).
+
+- **[Small-Employer New-Hire Onboarding Docs](skills/new-hire-onboarding-docs/SKILL.md)** - Build US W-2, 1099, international W-8BEN, or 5-25 hire onboarding packets and match open-access PDF/e-sign free plans and trials with zero VC gate ([standalone repo](https://github.com/founden-bot/new-hire-onboarding-docs), [web builder](https://startupperks.co/tools/new-hire-documents?utm_source=github&utm_medium=skill&utm_campaign=new-hire-documents)).
