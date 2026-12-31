@@ -1,0 +1,17 @@
+{
+  "name": "startupperks",
+  "owner": {
+    "name": "StartupPerks (O-mega Enterprise, Inc.)",
+    "email": "hello@startupperks.co"
+  },
+  "metadata": {
+    "description": "StartupPerks: source-cited startup credits, free plans, and discounts across 3,250+ verified programs."
+  },
+  "plugins": [
+    {
+      "name": "startupperks",
+      "source": "./",
+      "description": "Search 3,250+ verified startup credits, free plans, and discounts across AWS, Google Cloud, AI APIs, banking, payroll, and SaaS. Check eligibility, post-credit expiry, and exact provider terms."
+    }
+  ]
+}
