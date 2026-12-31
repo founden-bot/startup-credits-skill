@@ -1,0 +1,35 @@
+{
+  "name": "startupperks",
+  "displayName": "StartupPerks",
+  "version": "2.0.1",
+  "description": "Search 3,250+ verified startup credits, free plans, and discounts across AWS, Google Cloud, AI APIs, banking, payroll, and SaaS. Check eligibility, post-credit expiry, and exact provider terms.",
+  "author": {
+    "name": "StartupPerks (O-mega Enterprise, Inc.)",
+    "email": "hello@startupperks.co"
+  },
+  "homepage": "https://startupperks.co/mcp-server",
+  "repository": "https://github.com/founden-bot/startup-credits-skill",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "startupperks",
+    "startup-credits",
+    "startup-perks",
+    "aws-activate",
+    "cloud-credits",
+    "ai-credits",
+    "business-banking",
+    "saas-discounts",
+    "founders",
+    "mcp"
+  ],
+  "category": "integrations",
+  "tags": [
+    "startups",
+    "credits",
+    "cloud",
+    "finance",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}
