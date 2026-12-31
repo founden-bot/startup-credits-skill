@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "startupperks": {
+      "type": "http",
+      "url": "https://startupperks.co/api/mcp/cursor"
+    }
+  }
+}
