@@ -18,6 +18,17 @@ npx skills add founden-bot/startup-credits-skill
 
 Or copy a folder from `skills/` into your agent's skills folder (`.claude/skills/` for Claude Code).
 
+### As a Cursor plugin
+
+This repository is also a Cursor plugin (`.cursor-plugin/plugin.json`). It adds the skills above and the StartupPerks MCP server at `https://startupperks.co/api/mcp/cursor`. The server is free, only reads the catalog, and needs no account or key. To try it from a copy on your machine:
+
+```bash
+git clone https://github.com/founden-bot/startup-credits-skill
+agent --plugin-dir ./startup-credits-skill
+```
+
+Then ask: "Does Stripe have a startup program, and can a bootstrapped company use it?"
+
 ## Use
 
 Ask in your own words, inside a project:
@@ -63,7 +74,9 @@ The names of the providers you use, and one line about your company (stage, fund
 
 ## Who makes this
 
-StartupPerks. Some of the links on its site are from its partners. It might earn a commission if you click one.
+StartupPerks, run by O-mega Enterprise, Inc. Some of the links on its site are from its partners. It might earn a commission if you click one.
+
+[Privacy policy](https://startupperks.co/legal/privacy) (section 7 covers AI assistants) · [Terms](https://startupperks.co/legal/terms) · Support: hello@startupperks.co
 
 Something wrong or missing? [Tell us](https://startupperks.co/list-your-program), or open an issue.
 
