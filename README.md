@@ -10,6 +10,15 @@ Skills for coding agents (Claude Code, Codex, Cursor and others that read `SKILL
 - **us-company-setup** sets up a US company in the right order for founders in or outside the US: LLC or Delaware C corporation, state fee, EIN with or without a Social Security number, the 83(b) date, the first bank account and the yearly dates, with the current formation offers.
 - **client-software-audit** audits the software a startup or an accountant's client already pays for (QuickBooks, Xero, bank or card export): which startup programs still take paying customers, what yearly billing saves, and where an accounting firm gets partner pricing.
 
+
+## January 2, 2027 Verified Startup Credit Eligibility Update
+
+- **Full 33-Program 2027 Eligibility Matrix (AWS, Google Cloud, Azure, Cloudflare, Banking, Accounting, Payroll & Document Workflow):** see [`benchmarks/2027-startup-credit-eligibility-matrix.md`](benchmarks/2027-startup-credit-eligibility-matrix.md) (machine-readable JSON & CSV in `data/`).
+- **Live Q1 2027 Startup Formation & First-Accounts Hub:** https://startupperks.co/start
+- **2027 Developer & Billing Head-to-Head Comparisons:** [Cursor vs Kiro vs GitHub Copilot Startup Credits](https://startupperks.co/vs/cursor-vs-kiro-vs-github-copilot-startup-credits) | [Stripe Invoicing vs Numeral vs FreshBooks](https://startupperks.co/vs/stripe-invoicing-vs-numeral-vs-freshbooks-startup-billing)
+- **Active January 2027 Verified Deals (checked Jan 2, 2027):** Superlist `SUPERNEW27` (40% off yearly, ends Jan 7), Calilio (20.27% cashback + 20% off annual, ends Jan 10), RingCentral (6 months free, ends Jan 11), Synthesia (76% off first month / 54% off first year, ends Jan 11), Cloudways `WELCOME27` (ends Jan 15), Meshy `XMASGIFT70` (70% off annual, ends Jan 20).
+- **Zero-Auth MCP Server for Claude, Cursor, Grok & AI Agents:** `https://startupperks.co/api/mcp` ([Documentation](https://startupperks.co/mcp-server) | [mcp.tc Listing](https://mcp.tc/i/startupperks) | [A2A Registry](https://www.a2a-registry.org/agent/co.startupperks.startupperks)).
+
 ## Install
 
 ```bash
