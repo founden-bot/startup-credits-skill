@@ -110,3 +110,9 @@ MIT for the skills.
 - **[Small-Employer New-Hire Onboarding Docs](skills/new-hire-onboarding-docs/SKILL.md)** - Build US W-2, 1099, international W-8BEN, or 5-25 hire onboarding packets and match open-access PDF/e-sign free plans and trials with zero VC gate ([standalone repo](https://github.com/founden-bot/new-hire-onboarding-docs), [web builder](https://startupperks.co/tools/new-hire-documents?utm_source=github&utm_medium=skill&utm_campaign=new-hire-documents)).
 
 - **[First Customer Agreement & E-Sign Kit](skills/first-customer-agreement/SKILL.md)** - Prepare B2B SaaS Order Forms, Paid Pilots, Agency SOWs with deposits, or Enterprise Vendor Packets and match verified free/trial e-signature offers covering Deal #1 ([standalone repo](https://github.com/founden-bot/first-customer-contract-kit), [web builder](https://startupperks.co/tools/first-customer-agreement?utm_source=github&utm_medium=skill&utm_campaign=first-customer-agreement)).
+
+## Agent & AI-Assistant Discovery Endpoints (Updated Jan 2, 2027)
+- **AI Catalog v1.0:** `https://startupperks.co/.well-known/ai-catalog.json`
+- **MCP Server Card:** `https://startupperks.co/.well-known/mcp/server-card.json`
+- **A2A v0.3.0 Agent Card & JSON-RPC:** `https://startupperks.co/.well-known/agent-card.json` -> `https://startupperks.co/api/a2a`
+- **Q1 2027 Document & E-Signature Renewal Calculator (DocuSign/Acrobat/DocSend -> signNow/pdfFiller/DocHub/Papermark):** https://startupperks.co/document-renewals
